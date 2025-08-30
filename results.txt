@@ -1,0 +1,10 @@
+[Template 1 — Variant A] — Input:
+Genre: Mystery. Themes: legacy, betrayal. Characters: retired librarian, ambitious archivist.
+
+Output 1:
+Title: The Quiet Index
+Premise: ...
+Inciting incident: ...
+
+Output 2:
+...

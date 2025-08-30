@@ -1,0 +1,69 @@
+### TEMPLATE 1 — 10 Premise Pack
+Base:
+Genre: {genre}. Themes: {themes}. Characters: {characters}.
+Generate 10 distinct story premises. For each:
+- Title (3 words max)
+- 2-sentence premise
+- One-line inciting incident
+Ensure variety and avoid repeating plot shapes.
+
+Variant A (short & punchy):
+Keep each premise ≤ 2 sentences and genre-savvy.
+
+Variant B (theme-deep):
+Emphasize the theme and include one symbolic object for each premise.
+
+Variant C (twist-focused):
+Include a surprising but believable midpoint twist in each premise.
+
+---
+
+### TEMPLATE 2 — Character-driven Loglines
+Base:
+Protagonist: {protagonist} (flaw: {flaw}). Genre: {genre}. Theme: {theme}.
+Create 5 loglines where the central conflict arises from protagonist's flaw.
+Each logline: 1 sentence + 1 sentence explaining how the flaw causes the main obstacle.
+
+Variant A (comic):
+Make these loglines slightly humorous.
+Variant B (dark):
+Make stakes bleak and emotional.
+Variant C (youth):
+Protagonists are teens; use teen-specific obstacles.
+
+---
+
+### TEMPLATE 3 — Beat-sheet (3-act)
+Base:
+Write a concise beat-sheet (Act I, Act II, Act III) for a {genre} story exploring {theme}.
+Include: Protagonist name, central flaw, Setup, Catalyst, Midpoint reversal, Darkest hour, Climax, Resolution.
+Keep each beat 1–2 short lines.
+
+Variant A (action):
+Emphasize physical stakes and chase/escape scenes.
+Variant B (emotional arc):
+Emphasize internal change and relationships.
+Variant C (experimental):
+Use a nonlinear midpoint (a revealed false memory).
+
+---
+
+### TEMPLATE 4 — First Paragraph + Hook
+Base:
+Write a gripping first paragraph (4–6 sentences) for a {genre} story about {theme}.
+End the paragraph with a single-line question that hooks the reader.
+Keep tone: {tone}.
+
+Variant A (atmospheric):
+Use sensory detail; make it eerie.
+Variant B (fast start):
+Begin with action or dialogue.
+Variant C (intimate voice):
+Use first-person confessional tone.
+
+---
+
+INSTRUCTIONS:
+- Replace placeholders {genre}, {theme}, {characters}, {protagonist}, {flaw}, {tone}.
+- Run each filled prompt in ChatGPT (or your LLM).
+- Save the best outputs into results.txt, labeling which template/variant you used.
